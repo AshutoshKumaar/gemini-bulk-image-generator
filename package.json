@@ -1,0 +1,21 @@
+{
+  "name": "gemini",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Gemini bulk image generation tool",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "generate": "node index.js",
+    "generate:bulk": "node index.js --file prompts.txt",
+    "generate:dataset": "node index.js --dataset dataset.json",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Ashutosh Kumar",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.3.1"
+  }
+}

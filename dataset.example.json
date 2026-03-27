@@ -1,0 +1,427 @@
+[
+  {
+    "slug": "dubai-cost-of-living-2026-guide",
+    "prefix": "cost-living",
+    "mid_prompts": [
+      "Close up of a person's hands writing a monthly budget plan in a notebook, AED currency notes and coins visible, calculator nearby, clean minimalist desk in a Dubai apartment, warm soft lighting, organized financial planning mood, editorial documentary style. No text in image. Wide 16:9 format.",
+      "Interior of a modern mid-range Dubai apartment living room, well furnished and cozy, large window with city view, neutral warm tones, realistic everyday expat home setting, natural daylight, editorial interior photography. No text in image. Wide 16:9 format.",
+      "A person grocery shopping at a Carrefour supermarket in Dubai, pushing cart through bright modern supermarket aisle, fresh vegetables and products visible, everyday life in Dubai, candid editorial documentary style photography. No text in image. Wide 16:9 format.",
+      "A person transferring money on a UAE banking app on smartphone, sitting at a modern Dubai apartment desk, savings account screen visible, calm focused expression, warm natural light, financial security mood, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A young expat couple sitting together at a Dubai cafe reviewing monthly expenses on laptop, coffee cups on table, relaxed and organized mood, modern bright cafe interior, warm afternoon light, candid lifestyle editorial photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A person carefully checking their monthly salary slip and bank statement on a clean desk, calculator and notebook nearby, focused expression, warm natural light, financial planning mood, close up shot, editorial documentary style. No text in image. Wide 16:9 format.",
+      "A young couple visiting a modern Dubai apartment for rent viewing, real estate agent showing them around a bright empty apartment, large windows with city view, hopeful expressions, professional atmosphere, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person tracking weekly expenses on a smartphone budgeting app, sitting at a modern Dubai kitchen counter, coffee nearby, calm organized morning routine mood, warm natural light, close up of phone screen with hand, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person setting up automatic savings transfer on UAE banking app on laptop, piggy bank or savings jar visible on desk, satisfied and relieved expression, modern Dubai apartment background, warm lighting, financial security mood, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "best-areas-to-live-in-dubai",
+    "prefix": "areas",
+    "mid_prompts": [
+      "Aerial view of Dubai Marina neighborhood, luxury residential towers surrounding the marina, yachts docked, lush walking promenade visible, bright sunny day, stunning modern architecture, vibrant upscale community feel, cinematic wide angle editorial photography. No text in image. Wide 16:9 format.",
+      "A family walking along a tree-lined residential street in Jumeirah Dubai, parents with children, well maintained villas and gardens visible, warm morning sunlight, safe peaceful neighborhood atmosphere, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A young professional commuting on Dubai Metro, looking out window at passing modern cityscape, relaxed morning mood, clean metro interior, diverse commuters in background, golden morning light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A couple sitting at an outdoor cafe in Downtown Dubai, Burj Khalifa visible in background, relaxed weekend morning atmosphere, coffee cups on table, modern urban lifestyle, warm golden light, candid editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "Interior of a modern well furnished Dubai apartment in a residential community, cozy living space with balcony showing neighborhood view, neutral warm tones, everyday expat home atmosphere, natural daylight, editorial interior photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A person planning commute routes on Google Maps on laptop, Dubai metro map visible, notebook with neighborhood shortlist, organized research mood, clean modern desk setup, warm natural light, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person comparing apartment listings and neighborhood costs on laptop screen, calculator and notepad with pros and cons list visible, focused research mood, modern Dubai apartment setting, warm lighting, editorial documentary style. No text in image. Wide 16:9 format.",
+      "A couple stuck in Dubai evening rush hour traffic on Sheikh Zayed Road, cars visible ahead, modern skyscrapers on both sides, realistic commute experience, cinematic wide shot through windshield, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person signing a Dubai apartment lease agreement at a real estate office, agent across the table, documents spread out, confident satisfied expression, modern professional office environment, warm neutral lighting, editorial documentary photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "uae-labour-law-private-employees",
+    "prefix": "labour",
+    "mid_prompts": [
+      "A professional employee carefully reading an employment contract document at a modern Dubai office desk, focused expression, pen in hand, clean organized workspace, warm natural window light, serious and attentive mood, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A neat organized digital folder system on laptop screen showing employment documents, salary slips, contracts and official letters, person sitting at modern Dubai apartment desk, calm prepared mood, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A professional employee having a calm and constructive conversation with HR manager in a modern Dubai office meeting room, documents on table, both maintaining professional composure, glass walled office, natural daylight, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "Close up of hands organizing important employment documents, payslips, and official UAE ministry letters in a neat folder, clean desk surface, warm soft lighting, careful and methodical mood, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A professional visiting UAE Ministry of Human Resources office, modern government building interior, clean waiting area, official environment, person holding documents folder, calm and prepared expression, bright professional lighting, editorial documentary style. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A person slowly and carefully reading through an employment contract page by page at a clean desk, highlighter pen marking important clauses, notebook with notes nearby, focused serious expression, warm natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person scanning and saving important work documents on a smartphone, organized files on desk including salary slips and official letters, modern Dubai apartment setting, calm methodical mood, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A professional employee writing a clear and formal complaint email on laptop, organized notes and dates written in notebook beside them, calm composed expression, modern home office setup in Dubai, warm natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person submitting an official labour complaint at a UAE government service center, documents folder in hand, helpful staff member assisting across counter, modern clean government office interior, professional atmosphere, editorial documentary photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "dubai-weekend-itinerary-budget",
+    "prefix": "weekend",
+    "mid_prompts": [
+      "A young couple exploring Dubai old town Al Seef waterfront on a weekend, traditional Arabic architecture mixed with modern cafes along Dubai Creek, warm golden afternoon light, casual relaxed mood, dhow boats visible on water, editorial travel photography. No text in image. Wide 16:9 format.",
+      "A group of friends browsing the colorful Gold Souk in Deira Dubai, narrow traditional market lanes, glittering gold jewelry displays, diverse shoppers, warm evening lighting, vibrant authentic market atmosphere, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "People enjoying a budget meal at a casual local restaurant in Al Karama Dubai, colorful authentic South Asian food on table, relaxed dining atmosphere, simple clean restaurant interior, warm lighting, everyday Dubai dining experience, editorial food photography. No text in image. Wide 16:9 format.",
+      "Tourists and residents walking along Jumeirah beach at sunset, Dubai skyline visible in background, casual weekend beach atmosphere, golden light on water, families and couples relaxing, editorial lifestyle travel photography. No text in image. Wide 16:9 format.",
+      "A person checking Dubai metro map on smartphone at a metro station, planning weekend route, clean modern station interior, other commuters visible, bright lighting, organized travel planning mood, editorial documentary photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A person planning a weekend itinerary on notebook the evening before, Dubai attractions list, metro route map on phone, coffee cup nearby, relaxed planning mood, warm home lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person setting a daily food budget on smartphone notes app, wallet with AED cash visible, sitting at Dubai cafe, practical and organized mood, warm natural light, editorial lifestyle documentary photography. No text in image. Wide 16:9 format.",
+      "Tourists enjoying a free public area at Dubai Creek waterfront, traditional abra boat crossing visible, heritage buildings, mix of free outdoor experience, bright sunny day, authentic Dubai atmosphere, editorial travel photography. No text in image. Wide 16:9 format.",
+      "A couple checking last metro train timing on Dubai RTA app while at a tourist spot in the evening, planning return journey home, practical travel mood, warm evening light, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "how-to-find-jobs-in-uae-fast",
+    "prefix": "jobs",
+    "mid_prompts": [
+      "A confident young professional in smart casual attire sitting at a modern Dubai co-working space, focused on laptop screen showing LinkedIn profile, resume papers on desk, large windows with Dubai skyline, bright natural daylight, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "Close up of a well formatted professional CV resume document on a clean desk, person's hand making notes with red pen, focused editing mood, warm natural light, editorial documentary photography style. No text in image. Wide 16:9 format.",
+      "A professional attending a job interview in a modern Dubai corporate office, sitting across from interviewer, confident composed expression, smart formal attire, glass walled meeting room, natural daylight, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person tracking job applications on a spreadsheet on laptop, color coded organized system, coffee nearby, methodical and focused mood, modern home office setup, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A young professional shaking hands with a hiring manager after successful job offer in a Dubai office, both smiling, professional corporate environment, celebratory positive mood, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A person writing a targeted list of specific job roles they want on notebook, laptop open with job portal visible, focused strategic planning mood, modern desk setup, warm natural light, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A professional carefully rewriting and editing their CV resume on laptop, job description visible on second screen for reference, focused and determined expression, modern Dubai home office, warm lighting, editorial documentary style. No text in image. Wide 16:9 format.",
+      "A person applying for jobs across multiple platforms on laptop, LinkedIn, job portal and company website tabs open, organized multi-channel approach, modern workspace, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person reviewing their weekly job search progress on a tracking spreadsheet on laptop, noting response rates and follow ups needed, analytical and methodical mood, modern home office, warm lighting, editorial documentary photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "emirates-id-renewal-process",
+    "prefix": "eid",
+    "mid_prompts": [
+      "A person's hands carefully organizing UAE passport, Emirates ID card, and official documents on a clean white desk, methodical preparation mood, soft natural light, close up editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person carefully checking document details on laptop showing ICA UAE government portal, passport and papers beside laptop, focused verification mood, modern home office setup, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person at a modern UAE typing center or government service center submitting Emirates ID renewal application, helpful staff assisting, clean modern service center interior, professional atmosphere, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person tracking Emirates ID application status on smartphone UAE ICA app, sitting at home in Dubai, calm patient expression, modern apartment background, warm natural light, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person receiving and holding their brand new Emirates ID card, relieved and happy expression, modern Dubai apartment background, warm lighting, sense of accomplishment, editorial lifestyle documentary photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "Close up of hands carefully laying out all required UAE renewal documents in organized manner on clean desk, checklist visible, methodical preparation mood, soft warm lighting, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person carefully filling out Emirates ID renewal form on laptop, double checking each field, passport open beside laptop for reference, slow careful approach, modern desk setup, warm natural light, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person checking Emirates ID renewal application status on UAE government website on laptop, reference number noted in notebook, active tracking mood, modern home setup, warm lighting, editorial documentary style. No text in image. Wide 16:9 format.",
+      "A person saving and filing important Emirates ID confirmation documents and receipts in a neat digital folder on laptop, organized record keeping mood, modern Dubai apartment, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "uae-traffic-fine-check-guide",
+    "prefix": "traffic",
+    "mid_prompts": [
+      "A person checking UAE traffic fines on official RTA Dubai app on smartphone, sitting in a parked modern car, calm organized mood, Dubai road visible through windshield, natural daylight, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "Close up of a person's hands holding vehicle registration card and Emirates ID, important vehicle documents organized on car dashboard, neat and prepared mood, natural daylight, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person carefully verifying traffic fine details on a tablet showing official UAE police website, checking plate number and violation details before payment, careful verification mood, modern home setting, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person completing online payment for UAE traffic fine on laptop, secure payment screen visible, receipt being saved as screenshot, responsible and organized mood, modern desk setup, warm lighting, editorial documentary style. No text in image. Wide 16:9 format.",
+      "A person adding a monthly vehicle management reminder on phone calendar, organized routine habit mood, modern Dubai apartment, warm natural light, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A person gathering vehicle registration papers, Emirates ID and plate information before checking traffic fines, organized preparation on clean desk, methodical mood, warm natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person accessing official UAE RTA or police website on laptop to check traffic fines, official government portal visible on screen, safe and correct channel mood, modern home setup, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "Close up of person carefully reading traffic fine details on screen, checking amount date and violation type before paying, verification mood, warm soft lighting, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person saving traffic fine payment receipt on smartphone immediately after completing payment, organized record keeping habit, modern Dubai setting, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "start-small-business-in-dubai",
+    "prefix": "business",
+    "mid_prompts": [
+      "A young entrepreneur presenting their business idea on whiteboard to a small team in a modern Dubai co-working space, enthusiastic and focused, open plan modern office, natural daylight, startup energy mood, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A founder reviewing business plan and market research documents at a clean minimalist desk in Dubai, laptop open with spreadsheets, focused analytical mood, warm natural light, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A small business owner meeting with UAE business setup consultant at a modern office, trade license documents on desk, professional guidance atmosphere, clean corporate environment, warm neutral tones, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A entrepreneur reviewing weekly business metrics on laptop dashboard, sales data and lead tracking visible, analytical focused mood, modern Dubai office setup, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A small business owner confidently greeting their first client at a modern Dubai office or co-working space, handshake and positive first impression, professional warm atmosphere, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A founder conducting customer research interviews, talking to potential clients in a Dubai cafe, notebook and questions list visible, genuine conversation mood, warm ambient lighting, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "An entrepreneur testing their product or service with a small group of early customers in Dubai, feedback session mood, modern casual setting, positive collaborative atmosphere, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person setting up simple business systems on laptop, invoicing software and client tracking spreadsheet open, organized operational setup mood, modern Dubai home office, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A business owner reviewing weekly profit margins and demand data on laptop, notebook with key metrics, analytical improvement mood, modern Dubai office, warm natural light, editorial documentary photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "dubai-metro-and-nol-card-tips",
+    "prefix": "metro",
+    "mid_prompts": [
+      "Interior of a modern clean Dubai Metro carriage, diverse commuters seated and standing, futuristic train interior, bright lighting, morning rush hour atmosphere, editorial documentary photography style. No text in image. Wide 16:9 format.",
+      "A commuter tapping Nol card at Dubai Metro gate, smooth effortless entry, clean modern station, other commuters visible, professional morning routine mood, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person checking Dubai Metro route map on RTA app on smartphone, planning commute, modern metro station platform, other commuters in background, organized travel mood, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person topping up their Nol card at a modern self-service machine at Dubai Metro station, easy and quick process, clean station environment, editorial documentary photography style. No text in image. Wide 16:9 format.",
+      "Exterior of a modern elevated Dubai Metro station at golden hour, sleek futuristic architecture, Dubai cityscape visible below, editorial architectural photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A daily commuter walking purposefully through Dubai Metro station on a consistent morning routine, familiar route confidence, clean modern station, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person leaving home slightly earlier than usual for Dubai Metro commute, checking time on watch, calm unhurried mood, modern Dubai apartment building entrance, warm morning light, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person topping up Nol card on Sunday evening as a regular habit, phone showing low balance reminder, modern Dubai home setting, organized routine mood, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person reviewing monthly transport spending on phone showing Nol card transaction history, noting costs and patterns, analytical mood, modern Dubai apartment, warm lighting, editorial documentary photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "dubai-digital-marketing-trends-2026",
+    "prefix": "marketing",
+    "mid_prompts": [
+      "A marketing team having a focused strategy session in a modern Dubai agency office, whiteboard with campaign plan, laptops open, collaborative energy, large windows with city view, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A digital marketer analyzing website analytics and conversion data on multiple screens, graphs showing performance metrics, focused analytical mood, modern Dubai office setup, warm professional lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person conducting keyword research on laptop, search data and content planning visible on screen, strategic content planning mood, modern co-working space in Dubai, natural daylight, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A professional reviewing a landing page design on laptop, comparing ad copy with landing page message, checking alignment and clarity, modern Dubai office, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A small marketing team celebrating a successful campaign result in a modern Dubai office, laptop showing positive metrics, happy collaborative mood, modern interior, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A marketer researching customer search behavior on laptop, Google search results and autocomplete suggestions visible, customer intent research mood, modern Dubai workspace, warm natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A professional auditing a website landing page on laptop, making improvement notes, analyzing clarity and call to action, focused critical review mood, modern Dubai office, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A marketer reviewing a focused KPI dashboard showing qualified leads and conversion rates, meaningful metrics visible, analytical decision making mood, modern Dubai office setup, warm lighting, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person making small weekly improvements to a marketing campaign, A/B test results on screen, iterative improvement mood, modern Dubai workspace, warm natural light, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "dubai-visa-types-expats-2026",
+    "prefix": "visa",
+    "mid_prompts": [
+      "A person reviewing different UAE visa options on laptop, official UAE government immigration website visible, research and planning mood, modern home office in Dubai, warm natural light, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "Close up of UAE residence visa document and passport on a clean desk, official stamps visible, important documentation mood, soft natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A freelancer working independently at a modern Dubai co-working space, laptop open, free zone permit and documents on desk, flexible independent work lifestyle mood, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A professional couple looking at UAE property investment brochure, discussing Golden Visa eligibility, modern Dubai real estate office setting, aspirational mood, warm neutral tones, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person completing UAE visa application online, ICP portal visible on laptop, documents organized beside laptop, careful accurate submission mood, modern home office, warm lighting, editorial documentary photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A person reviewing UAE visa category eligibility checklist on laptop, notes being taken, matching their profile to right visa type, organized research mood, modern home setup, warm natural light, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person organizing required visa documents in neat folder, passport, qualification certificates and financial statements visible, thorough preparation mood, clean desk, warm lighting, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person submitting UAE visa application through official ICP portal on laptop, careful accurate data entry, official government website on screen, methodical submission mood, modern home office, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person completing Emirates ID biometrics at a modern UAE typing center or service center, professional staff assisting, clean government service environment, editorial documentary photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "golden-visa-uae-how-to-apply",
+    "prefix": "goldenvisa",
+    "mid_prompts": [
+      "A successful professional holding UAE Golden Visa document with pride, warm confident smile, modern Dubai apartment with skyline view background, aspirational achievement mood, golden hour lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A property investor reviewing luxury Dubai real estate documents, property valuation certificate on desk, laptop showing property portal, investment planning mood, premium office setting, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A skilled professional doctor or engineer reviewing UAE Golden Visa talent category eligibility on laptop, qualification certificates nearby, hopeful research mood, modern office setting, natural daylight, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A family celebrating UAE Golden Visa approval together in a modern Dubai apartment, happy milestone mood, warm home atmosphere, sense of long term stability and belonging, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person organizing properly attested academic and professional certificates for UAE Golden Visa application, neat document folder, methodical preparation mood, clean desk, warm lighting, editorial documentary photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A person reviewing UAE Golden Visa qualifying categories on official ICP website on laptop, checking eligibility criteria carefully, research planning mood, modern home office, warm natural light, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A property investor at Dubai Land Department DLD office receiving eligibility certificate, helpful official staff, modern government office interior, professional milestone mood, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person completing medical fitness test at a UAE approved health center, professional medical environment, routine process mood, clean modern clinic interior, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person getting documents attested at UAE embassy or foreign affairs office, official stamping process, organized document folder, important step in process mood, professional atmosphere, editorial documentary photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "freelance-in-dubai-complete-guide",
+    "prefix": "freelance",
+    "mid_prompts": [
+      "A confident freelancer working at a stylish Dubai cafe, laptop open with design work, coffee cup nearby, relaxed productive atmosphere, modern interior with street view, freedom and flexibility mood, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A freelancer reviewing free zone options and costs on laptop, IFZA and Dubai Media City websites open for comparison, research planning mood, modern home office, warm natural light, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A freelancer opening a business bank account at a modern UAE bank branch, trade license documents on counter, helpful bank staff, professional milestone mood, modern banking interior, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A freelancer networking at a professional industry event in Dubai, business cards exchanging, modern event venue, diverse professional crowd, warm ambient lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A freelancer sending a professional invoice on laptop, clean invoicing software visible on screen, organized billing system, professional home office setup, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A person researching and comparing free zone options for freelance permit on laptop, different free zone websites open, comparison notes on notebook, analytical research mood, modern home office, warm natural light, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person completing freelance permit application at a UAE free zone office, helpful registration staff, modern free zone business center interior, professional process mood, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A freelancer setting up a digital business bank account on laptop, Wio Bank or similar modern banking app interface visible, fast simple modern banking mood, clean home desk, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A freelancer updating their LinkedIn profile on laptop showing UAE-based independent consultant status, professional profile optimization mood, modern co-working space, natural daylight, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "dubai-rental-guide-2026",
+    "prefix": "rental",
+    "mid_prompts": [
+      "A young expat couple viewing a modern unfurnished Dubai apartment with a real estate agent, bright spacious living room with floor-to-ceiling windows showing city view, agent explaining features, hopeful expressions, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "Close up of a person carefully reading through a Dubai tenancy contract, highlighting important clauses with pen, serious thorough review mood, clean desk, warm natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person checking property ownership verification on Dubai REST app on smartphone, sitting at modern home, due diligence and safety mood, warm natural light, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person completing Ejari registration for Dubai rental contract online on laptop, official RERA portal visible, legal compliance mood, modern home office, warm lighting, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A couple signing a Dubai apartment rental agreement, both smiling with satisfied expressions, real estate agent witnessing, professional office setting, milestone achievement mood, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A person setting clear rental budget on notebook before starting apartment search, monthly cost calculations, disciplined planning mood, modern Dubai home office, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person using Dubai REST app on smartphone to verify property ownership before paying deposit, careful due diligence mood, modern apartment setting, natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person slowly reading every clause of a Dubai lease contract, legal document spread on desk, serious careful review mood, warm desk lamp light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person completing Ejari rental registration on laptop within first week of moving into Dubai apartment, boxes still visible in background, responsible tenant mood, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "health-insurance-uae-guide",
+    "prefix": "health",
+    "mid_prompts": [
+      "A person reading their health insurance policy document carefully at a clean desk, highlighting key coverage details, important sections marked, thorough understanding mood, warm natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A patient registering at a modern UAE hospital or clinic reception desk, insurance card being presented, professional healthcare environment, clean modern medical facility, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person searching for in-network doctors and clinics on health insurance app on smartphone, sitting in Dubai apartment, proactive healthcare planning mood, warm natural light, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person calling health insurance company helpline, holding insurance card and medical documents, seeking pre-authorization for treatment, responsible healthcare navigation mood, modern home setting, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person organizing health insurance documents, medical receipts and claim forms in a neat folder, prepared and organized mood, clean desk setup, warm lighting, editorial documentary photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A person reading their health insurance policy booklet on first day of employment, sitting at home desk, important document review mood, warm natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person searching for nearest in-network clinic on insurance provider app, phone in hand, sitting at modern Dubai apartment, proactive healthcare planning, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person calling insurance helpline to verify pre-authorization requirement before specialist visit, organized approach to healthcare, modern home setting, calm focused mood, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person writing a formal appeal letter for rejected insurance claim on laptop, medical documents and rejection letter visible, determined and organized mood, modern home office, warm lighting, editorial documentary photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "uae-banking-guide-expats",
+    "prefix": "banking",
+    "mid_prompts": [
+      "A young expat at a modern UAE bank branch opening account, speaking with friendly bank representative, documents on counter, professional warm atmosphere, modern banking interior, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "Close up of person reading bank fee schedule document carefully before signing, highlighting important charges, thorough review mood, bank branch or home setting, warm natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person using modern UAE banking app on smartphone, transfer money internationally, clean app interface, sitting at modern Dubai apartment, convenience of digital banking mood, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person comparing remittance service rates on laptop, Al Ansari and Wise websites open side by side, smart money saving research mood, modern home setup, warm natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person completing digital bank account opening on laptop or tablet, uploading documents online, modern paperless banking process mood, clean home office, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A person preparing all required documents for UAE bank account opening, passport, visa, Emirates ID and salary certificate organized neatly on desk, thorough preparation mood, warm natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person carefully choosing between current account and salary account options on bank website, comparing features side by side on laptop, informed decision making mood, modern home setup, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person reading and highlighting bank schedule of charges document before signing account agreement, important fee awareness mood, clean desk, warm natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person setting up regular international money transfer on specialist remittance app, comparing rates with bank, smart financial habit mood, modern Dubai apartment, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "school-guide-dubai-families",
+    "prefix": "school",
+    "mid_prompts": [
+      "A happy family with young children walking through the entrance of a modern international school in Dubai, bright cheerful building, children in school uniforms, warm morning sunlight, welcoming positive atmosphere, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "Parents reviewing KHDA school inspection reports on laptop, comparing school ratings and curriculum options, thorough research mood, modern home setting, warm lighting, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "Parents visiting a bright modern classroom during a school open day in Dubai, teacher welcoming families, children engaged in learning activities, positive educational environment, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A child happily arriving at school in Dubai, backpack on, smiling and waving goodbye to parent, safe welcoming school entrance, bright morning light, joyful editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "Parents meeting with school principal in a modern office to ask important questions about school culture and support systems, engaged conversation, professional educational setting, warm neutral tones, editorial documentary photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "Parents sitting together researching school curriculum options on laptop, British vs IB vs Indian curriculum comparison, thoughtful decision making mood, modern home setting, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A parent using KHDA school ratings website on laptop to shortlist Dubai schools, rating filters and school names visible, organized research mood, modern home office, warm natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "Parents visiting a Dubai school during actual school day not open day, observing real classroom environment, teacher interactions, authentic school culture assessment mood, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A parent asking thoughtful questions to school principal during meeting, notepad with prepared questions visible, engaged and informed parent mood, modern school office, warm lighting, editorial documentary photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "uae-driving-license-guide",
+    "prefix": "driving",
+    "mid_prompts": [
+      "A student sitting in a driving school car with instructor beside them in Dubai, student focused on road ahead, hands on steering wheel, instructor calmly observing, bright sunny Dubai road with palm trees, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person studying UAE driving theory test questions on RTA app on smartphone, focused study mood, sitting at modern desk, notepad with key points, warm natural light, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A driving student practicing parking maneuver in a Dubai driving institute practice area, RTA approved institute setting, instructor guiding, focused practice mood, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person receiving their UAE driving license at an RTA service center, happy proud expression, helpful staff handing over license, milestone achievement mood, modern government service center, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A new driver confidently driving on a modern Dubai road, palm trees and skyline visible, sense of independence and achievement, bright sunny day, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A person checking UAE driving license conversion eligibility on RTA website on laptop, nationality eligibility table visible, important first step research mood, modern home setup, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person registering at a Dubai driving institute front desk, documents in hand, Emirates Driving Institute or similar, helpful registration staff, modern institute reception, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A driving student attending a theory class at a Dubai driving institute, instructor teaching road rules, modern classroom with projected slides, focused learning mood, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A student taking UAE driving road test with RTA evaluator in car, focused and composed performance, Dubai test route road, professional assessment mood, editorial documentary photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "uae-gratuity-end-of-service-calculator",
+    "prefix": "gratuity",
+    "mid_prompts": [
+      "A professional employee reviewing end of service gratuity calculation documents at a Dubai office desk, calculator and salary slips visible, thoughtful financial planning mood, clean corporate environment, warm neutral lighting, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "Close up of a person calculating gratuity amount on calculator with salary slips spread on desk, precise financial calculation mood, warm soft light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "An employee having a professional conversation with HR manager about end of service entitlements, requesting written breakdown, documents on table, calm assertive communication mood, modern Dubai office, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person organizing all employment records including contracts, salary slips and official letters in preparation for end of service calculation, methodical document organization mood, clean desk, warm lighting, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person submitting a formal gratuity dispute at UAE Ministry of Human Resources office, organized document folder in hand, professional staff assisting, calm determined mood, modern government office, editorial documentary photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "Close up of a salary slip highlighting the basic salary section separately from allowances, important distinction visible, financial document detail mood, warm soft lighting, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person doing gratuity calculation on calculator with notepad showing formula steps, mathematical precision mood, organized desk, warm natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "An employee professionally requesting end of service calculation breakdown from HR in writing, email being composed on laptop, assertive professional communication mood, modern office, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person filing a formal labour complaint at MOHRE with complete organized documents, prepared and confident, professional government office environment, editorial documentary photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "uae-work-permit-guide",
+    "prefix": "workpermit",
+    "mid_prompts": [
+      "A professional HR manager explaining UAE employment documents to a new employee in a modern Dubai corporate office, work permit and visa documents on desk, welcoming onboarding atmosphere, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "Close up of UAE work permit and residence visa documents on a clean desk, official stamps and details visible, important employment documentation mood, soft natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A professional employee transitioning between jobs in Dubai, meeting new employer HR team, smooth handover conversation, modern corporate office, professional transition mood, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person checking their salary has been credited on time via WPS notification on smartphone, UAE bank app showing salary credit, relieved and assured mood, modern Dubai apartment, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person consulting with a PRO public relations officer about UAE work permit process, professional guidance setting, documents being reviewed together, informative helpful mood, modern office, editorial documentary photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "An infographic style image showing three UAE employment documents side by side, residence visa work permit and Emirates ID cards, organized and clear documentation overview, clean background, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A new employee confirming with HR team that work permit process has been initiated, professional conversation in modern Dubai office, employer fulfilling legal obligation mood, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A professional smoothly transitioning between two Dubai companies, new employer HR team ready with documents, organized job change process, modern corporate environment, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person reviewing their employment contract to confirm it matches MOHRE registered terms, careful comparison mood, contract document on desk, home office setting, warm lighting, editorial documentary photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "abu-dhabi-vs-dubai-living-guide",
+    "prefix": "abudhabidubai",
+    "mid_prompts": [
+      "Split perspective showing Abu Dhabi Sheikh Zayed Grand Mosque on left and Dubai Burj Khalifa skyline on right, both stunning and iconic, clear visual comparison, cinematic wide editorial photography. No text in image. Wide 16:9 format.",
+      "Abu Dhabi Corniche waterfront promenade, families walking along beautiful waterfront, calmer pace of life, lush greenery, modern city backdrop, peaceful atmosphere, editorial travel photography. No text in image. Wide 16:9 format.",
+      "Busy Dubai Marina promenade with professionals and young expats, energetic cosmopolitan atmosphere, luxury yachts, modern towers, vibrant commercial energy, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A professional commuting between Abu Dhabi and Dubai on a modern highway, car driving on well maintained UAE road, distance and commute reality mood, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A family enjoying a relaxed afternoon at Yas Island or Saadiyat Beach Abu Dhabi, beautiful calm beach, modern infrastructure visible, family lifestyle mood, warm afternoon light, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A professional reviewing job opportunities in both Abu Dhabi and Dubai on laptop, job portals showing both cities, career decision making mood, modern home office, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person comparing rental costs and living expenses for Abu Dhabi vs Dubai on spreadsheet on laptop, cost of living comparison research mood, modern home setup, warm natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person experiencing the calm evening atmosphere of Abu Dhabi corniche versus the busy Dubai Marina, split experience mood, editorial travel lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person visiting both Abu Dhabi and Dubai on a regular weekday evening to compare the real atmosphere, authentic city experience comparison mood, editorial documentary photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "dubai-food-guide-locals-expats",
+    "prefix": "food",
+    "mid_prompts": [
+      "Vibrant busy local food street in Al Karama Dubai, diverse crowd of expats and locals dining at outdoor tables, colorful authentic South Asian restaurant fronts, aromatic food dishes, warm evening street lighting, editorial food photography. No text in image. Wide 16:9 format.",
+      "A spread of authentic South Asian or Middle Eastern dishes on a table at a local Dubai restaurant, colorful flavorful food, warm atmospheric lighting, genuine everyday Dubai dining experience, editorial food photography. No text in image. Wide 16:9 format.",
+      "A person buying fresh vegetables and fruits at a local neighborhood produce shop in Dubai, friendly South Asian shopkeeper, affordable fresh produce, everyday local shopping habit, warm lighting, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "Dubai Friday brunch scene at a mid-range restaurant, diverse expat group enjoying a leisurely meal together, relaxed social atmosphere, modern restaurant interior, warm ambient lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person shopping smart at Carrefour or Lulu hypermarket in Dubai, comparing prices, trolley with groceries, practical budget shopping mood, bright supermarket interior, editorial documentary photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A person walking through Al Karama neighborhood discovering local budget restaurants, diverse food options visible on street, exploratory mood, warm evening lighting, editorial documentary lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person buying fresh produce from a local neighborhood vegetable shop in Dubai, friendly interaction with shopkeeper, affordable fresh food, smart shopping habit mood, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person reviewing their weekly meal plan and food budget on smartphone notes, sitting at modern Dubai kitchen, organized meal planning mood, warm morning light, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A group of friends enjoying Dubai Friday brunch at a modern restaurant, relaxed social dining, good value food spread, happy social mood, warm restaurant ambiance, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "remittance-sending-money-abroad-uae",
+    "prefix": "remittance",
+    "mid_prompts": [
+      "A person at a modern Al Ansari Exchange branch in Dubai sending money abroad, friendly exchange staff assisting, transaction receipt visible, professional and trustworthy atmosphere, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person comparing exchange rates between bank and Wise app on smartphone, side by side rate comparison visible, smart money saving research mood, modern Dubai apartment, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A family video calling their relatives back home after sending money, happy connected mood, modern Dubai apartment, laptop open showing video call, warmth of supporting family abroad, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "Close up of a person saving international transfer receipt on smartphone immediately after completing transaction, organized record keeping habit, important financial documentation mood, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person setting up a rate alert notification on Wise or remittance app on smartphone, smart timing strategy for better exchange rates, modern Dubai apartment, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A person using Google to check current AED exchange rate mid-market price on laptop, then comparing with bank rate, understanding the real cost of transfer mood, modern home setup, warm natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person setting a currency rate alert on Wise app on smartphone, target rate being entered, strategic remittance timing mood, modern Dubai apartment, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person at a licensed UAE exchange house completing an international transfer, all documents in order, licensed legitimate channel mood, professional exchange branch interior, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A person filing international transfer receipts in an organized digital folder on laptop, all transaction records saved properly, responsible financial record keeping mood, modern home office, warm lighting, editorial documentary photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "uae-tax-free-income-guide",
+    "prefix": "tax",
+    "mid_prompts": [
+      "A happy professional reviewing their tax-free salary and growing savings on laptop in a modern Dubai apartment, financial freedom and prosperity mood, large windows with city view, warm golden tones, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A business owner meeting with a UAE corporate tax accountant in a modern Dubai office, financial documents and corporate tax papers on desk, professional guidance atmosphere, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "An expat consulting with an international tax adviser about home country reporting obligations, professional discussion, important financial compliance mood, modern office setting, warm neutral tones, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A business owner reviewing VAT registration requirements on FTA UAE website on laptop, compliance research mood, modern Dubai home office, warm natural light, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A professional calculating their annual savings advantage from tax-free UAE income on spreadsheet, significant financial benefit visible in numbers, satisfied and motivated mood, modern desk, warm lighting, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A UAE resident confirming zero personal income tax status with satisfaction, no tax return filing required, financial freedom confirmation mood, modern Dubai apartment, golden hour light, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A professional consulting an international tax specialist about home country filing obligations, important compliance conversation, modern professional office, neutral serious tone, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A business owner working with a UAE corporate tax accountant from the first year of operations, proactive compliance approach, modern Dubai accounting office, warm professional atmosphere, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "A business owner registering for VAT on FTA UAE website on laptop, official government tax portal visible, compliance responsibility mood, modern home office, warm lighting, editorial documentary photography. No text in image. Wide 16:9 format."
+    ]
+  },
+  {
+    "slug": "expat-life-dubai-realistic-guide",
+    "prefix": "expat",
+    "mid_prompts": [
+      "A diverse group of happy expat friends gathered at a rooftop social event in Dubai, stunning Dubai skyline with Burj Khalifa at sunset, casual smart attire, laughing and enjoying together, warm golden hour lighting, cinematic editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A young professional expat enjoying Dubai beach on a beautiful October morning, Jumeirah beach, clear blue sky, relaxed and happy, warm pleasant weather, sense of good life quality, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "An expat professional at their work desk in a modern Dubai office, focused and performing well, career growth mood, professional corporate environment, natural daylight, editorial documentary photography. No text in image. Wide 16:9 format.",
+      "An expat family enjoying a park in Dubai on a beautiful winter day, children playing, parents relaxed, green community park, pleasant weather, quality family life abroad mood, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "An expat sitting at a Dubai cafe in summer looking out at the hot sunny street, acknowledging the summer heat reality, indoor cool refuge mood, honest editorial documentary photography. No text in image. Wide 16:9 format."
+    ],
+    "step_prompts": [
+      "A person on their first day in Dubai setting up a budget spreadsheet on laptop, organized financial planning from day one, proactive approach to tax-free income, modern apartment with unpacked boxes, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A person booking their summer holiday flights home from Dubai, planning around the summer heat, organized forward planning mood, laptop open with flight booking site, modern Dubai apartment, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "An expat joining a sports club or social group in Dubai, meeting new people, genuine social investment, community building mood, modern sports facility or social venue, warm atmosphere, editorial lifestyle photography. No text in image. Wide 16:9 format.",
+      "A professional expat writing down their personal goals and timeline for Dubai chapter in a journal, intentional planning mood, modern Dubai apartment, warm evening light, editorial lifestyle photography. No text in image. Wide 16:9 format."
+    ]
+  }
+]

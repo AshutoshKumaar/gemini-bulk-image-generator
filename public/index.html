@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini Bulk Image Forge</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-left"></div>
+    <div class="ambient ambient-right"></div>
+
+    <main class="shell">
+      <section class="hero card">
+        <p class="eyebrow">Bulk Gemini Tool</p>
+        <h1>Paste many prompts. Save every image where you want.</h1>
+        <p class="lede">
+          One prompt per line, optional reference image, and a folder path that can
+          point to Desktop, Pictures, or any other local directory you choose.
+        </p>
+      </section>
+
+      <section class="workspace">
+        <form id="generate-form" class="card composer">
+          <div class="mode-switch">
+            <button
+              type="button"
+              class="mode-button active"
+              data-mode="dataset"
+              aria-pressed="true"
+            >
+              Dataset JSON
+            </button>
+            <button
+              type="button"
+              class="mode-button"
+              data-mode="prompts"
+              aria-pressed="false"
+            >
+              Prompt Lines
+            </button>
+          </div>
+
+          <section id="dataset-section" class="mode-panel">
+            <label class="field">
+              <span>Dataset JSON</span>
+              <textarea
+                id="dataset-json"
+                name="datasetJson"
+                rows="12"
+                placeholder='[{"slug":"dubai-cost-of-living-2026-guide","prefix":"cost-living","mid_prompts":["Prompt 1"],"step_prompts":["Prompt 2"]}]'
+              ></textarea>
+              <small id="dataset-stats">0 entries detected</small>
+            </label>
+
+            <label class="field upload-field">
+              <span>Upload JSON file (optional)</span>
+              <input id="dataset-file" type="file" accept=".json,application/json" />
+              <small id="dataset-file-name">No JSON file selected</small>
+            </label>
+          </section>
+
+          <section id="prompts-section" class="mode-panel hidden">
+            <label class="field">
+              <span>Bulk prompts</span>
+              <textarea
+                id="prompts"
+                name="prompts"
+                rows="9"
+                placeholder="A cinematic lion portrait in gold light&#10;A flat logo of a green leaf and river&#10;A futuristic shoe product render on white background"
+              ></textarea>
+              <small id="prompt-count">0 prompts detected</small>
+            </label>
+          </section>
+
+          <label class="field">
+            <span>Save folder</span>
+            <input
+              id="output-directory"
+              name="outputDirectory"
+              type="text"
+              placeholder="C:\Users\User\Pictures\Gemini Bulk Images"
+              required
+            />
+            <div class="folder-actions">
+              <button type="button" class="ghost-button" data-fill="default">Default</button>
+              <button type="button" class="ghost-button" data-fill="desktop">Desktop</button>
+              <button type="button" class="ghost-button" data-fill="pictures">Pictures</button>
+            </div>
+          </label>
+
+          <label class="field upload-field">
+            <span>Reference image (optional)</span>
+            <input id="image-input" type="file" accept="image/png,image/jpeg,image/webp" />
+            <small id="image-name">No image selected</small>
+          </label>
+
+          <div class="actions">
+            <button id="generate-button" type="submit">Generate dataset</button>
+            <div class="inline-meta">
+              <span id="model-badge" class="pill">Loading model...</span>
+              <span id="mode-hint" class="pill subtle">Slug folders + manifest output</span>
+            </div>
+          </div>
+        </form>
+
+        <section class="card result-card">
+          <div class="result-head">
+            <div>
+              <p class="eyebrow">Results</p>
+              <h2 id="summary-title">Ready for batch generation</h2>
+            </div>
+            <span id="status" class="status">Ready</span>
+          </div>
+
+          <div id="empty-state" class="empty-state">
+            <p>Your generated batch will appear here with image previews and save paths.</p>
+          </div>
+
+          <div id="summary-panel" class="summary-panel hidden">
+            <p><strong>Folder:</strong> <span id="saved-folder"></span></p>
+            <p><strong>Summary:</strong> <span id="summary-text"></span></p>
+          </div>
+
+          <section id="results-grid" class="results-grid hidden"></section>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
